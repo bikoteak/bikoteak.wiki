@@ -18,7 +18,7 @@ USE jugadore
 BROW
 ```
 
-Y con eso, se nos abre la base de datos del programa.
+Y con eso, se nos abre la base de datos de jugadores.
 
 O por ejemplo:
 
