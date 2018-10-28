@@ -55,7 +55,7 @@ Para comenzar un torneo, hay que hacer:
 
 `Inicio de torneo` -> `Comienzo del torneo`
 
-Una vez que esté preparado desde Inicio de torneo -> Modificación de jugadores podemos dar de alta a jugadores. También se pueden dar de alta desde Inicio de torneo -> Altas desde fichero, pero no sé cómo funciona eso, habrá que meterle algún archivo específico, supongo que algún DBF con algún formato...
+Una vez que esté preparado desde `Inicio de torneo` -> `Modificación de jugadores` podemos dar de alta a jugadores. También se pueden dar de alta desde `Inicio de torneo` -> `Altas desde fichero`, pero no sé cómo funciona eso, habrá que meterle algún archivo específico, supongo que algún DBF con algún formato...
 
 En modificación de jugadores tenemos 4 opciones en euskera:
 
